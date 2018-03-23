@@ -1,0 +1,68 @@
+<h1>Timeline for POA Blockchain Explorer</h1>
+<h3>Explorer for Contributors</h3>
+<table>
+<thead>
+<tr>
+<th>Todo</th>
+<th>Description</th>
+<th>Target Completion Date</th>
+<th>Completed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>View Blocks</td>
+<td>Contributor sees new block details for each new block.</td>
+<td>-</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>View Blocks</td>
+<td>Contributor sees new block details for each new block.</td>
+<td>-</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>View Blocks</td>
+<td>Contributor sees new block details for each new block.</td>
+<td>-</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>View Blocks</td>
+<td>Contributor sees new block details for each new block.</td>
+<td>-</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>View Blocks</td>
+<td>Contributor sees new block details for each new block.</td>
+<td>-</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>View Blocks</td>
+<td>Contributor sees new block details for each new block.</td>
+<td>-</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>View Blocks</td>
+<td>Contributor sees new block details for each new block.</td>
+<td>-</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>View Blocks</td>
+<td>Contributor sees new block details for each new block.</td>
+<td>-</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>View Blocks</td>
+<td>Contributor sees new block details for each new block.</td>
+<td>-</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
