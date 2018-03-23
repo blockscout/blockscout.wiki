@@ -1,3 +1,5 @@
+# POA Explorer Wiki
+
 POA Network is an Ethereum sidechain utilizing Proof of Authority Consensus. At the moment, Etherscan/Etherchain are not friendly to forks or sidechains, and without a full-featured block explorer, these types of projects are at a disadvantage. We dedicated ourselves to change that.
 
 Our goal is to build an open source blockchain explorer compatible with any EVM-based Ethereum network. It should be 
