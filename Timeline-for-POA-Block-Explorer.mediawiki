@@ -14,7 +14,7 @@
 <td>View Blocks</td>
 <td>Contributor sees new block details for each new block.</td>
 <td>-</td>
-<td>Yes</td>
+<td>&#10004;</td>
 </tr>
 <tr>
 <td>View Pending Transactions</td>
@@ -26,43 +26,43 @@
 <td>View Transactions</td>
 <td>Contributor sees transaction details and status.</td>
 <td>-</td>
-<td>Yes</td>
+<td>&#10004;</td>
 </tr>
 <tr>
 <td>View Internal Transactions</td>
 <td>Contributor sees internal transactions for parent hash.</td>
 <td>-</td>
-<td>Yes</td>
+<td>&#10004;</td>
 </tr>
 <tr>
 <td>View Events</td>
 <td>Contributor sees events for a transaction.</td>
 <td>4/29/2018</td>
-<td>No</td>
+<td>-</td>
 </tr>
 <tr>
 <td>View Accounts</td>
 <td>Contributor sees account details such as balances.</td>
 <td>-</td>
-<td>Yes</td>
+<td>&#10004;</td>
 </tr>
 <tr>
 <td>ERC20 Token Support</td>
-<td>Contributor sees new block details for each new block.</td>
+<td>Contributor sees token transfers and balances for ERC20 tokens within accounts.</td>
+<td>5/30/2018</td>
 <td>-</td>
-<td>Yes</td>
 </tr>
 <tr>
 <td>ERC 721 Token Support</td>
-<td>Contributor sees new block details for each new block.</td>
+<td>Contributor sees token transfers and balances for ERC721 tokens within accounts.</td>
+<td>7/31/2018</td>
 <td>-</td>
-<td>Yes</td>
 </tr>
 <tr>
 <td>ERC 725 Token Support</td>
-<td>Contributor sees new block details for each new block.</td>
+<td>Contributor sees token transfers and balances for ERC721 tokens within accounts.</td>
+<td>7/31/2018</td>
 <td>-</td>
-<td>Yes</td>
 </tr>
 </tbody>
 </table>
