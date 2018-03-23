@@ -17,49 +17,49 @@
 <td>Yes</td>
 </tr>
 <tr>
-<td>View Blocks</td>
+<td>View Pending Transactions</td>
+<td>Contributor sees pending transactions in mem pool.</td>
+<td>-</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>View Transactions</td>
+<td>Contributor sees transaction details and status.</td>
+<td>-</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>View Internal Transactions</td>
+<td>Contributor sees internal transactions for parent hash.</td>
+<td>-</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>View Events</td>
+<td>Contributor sees events for a transaction.</td>
+<td>4/29/2018</td>
+<td>No</td>
+</tr>
+<tr>
+<td>View Accounts</td>
+<td>Contributor sees account details such as balances.</td>
+<td>-</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>ERC20 Token Support</td>
 <td>Contributor sees new block details for each new block.</td>
 <td>-</td>
 <td>Yes</td>
 </tr>
 <tr>
-<td>View Blocks</td>
+<td>ERC 721 Token Support</td>
 <td>Contributor sees new block details for each new block.</td>
 <td>-</td>
 <td>Yes</td>
 </tr>
 <tr>
-<td>View Blocks</td>
-<td>Contributor sees new block details for each new block.</td>
-<td>-</td>
-<td>Yes</td>
-</tr>
-<tr>
-<td>View Blocks</td>
-<td>Contributor sees new block details for each new block.</td>
-<td>-</td>
-<td>Yes</td>
-</tr>
-<tr>
-<td>View Blocks</td>
-<td>Contributor sees new block details for each new block.</td>
-<td>-</td>
-<td>Yes</td>
-</tr>
-<tr>
-<td>View Blocks</td>
-<td>Contributor sees new block details for each new block.</td>
-<td>-</td>
-<td>Yes</td>
-</tr>
-<tr>
-<td>View Blocks</td>
-<td>Contributor sees new block details for each new block.</td>
-<td>-</td>
-<td>Yes</td>
-</tr>
-<tr>
-<td>View Blocks</td>
+<td>ERC 725 Token Support</td>
 <td>Contributor sees new block details for each new block.</td>
 <td>-</td>
 <td>Yes</td>
