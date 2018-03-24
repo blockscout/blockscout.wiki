@@ -14,6 +14,6 @@ Below you'll find documents related to the POA Blockchain Explorer:
 
 * [Overview](https://github.com/poanetwork/poa-explorer/wiki/POA-Block-Explorer-and-Web3-Grant-Overview)
 * [Timeline](https://github.com/poanetwork/poa-explorer/wiki/Timeline-for-POA-Block-Explorer)
-* [Developers]()
+* [Developers](https://github.com/poanetwork/poa-explorer/wiki/Developers-for-POA-Explorer)
 * [Current Progress](https://explorer-sokol.poa.network/en)
 
