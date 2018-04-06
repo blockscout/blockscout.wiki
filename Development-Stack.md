@@ -12,7 +12,7 @@
 * Facebook (Facebook chat backend)
 * Whatsapp (Messaging for smartphones)
 
-# Elixir 1.5+
+# Elixir 1.6+
 * Elixir is a dynamic and functional language.
 * Designed for building scalable and maintainable applications.
 * Leverages the Erlang VM, known for running low-latency, distributed and fault-tolerant systems.
