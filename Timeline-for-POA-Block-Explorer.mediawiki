@@ -159,7 +159,7 @@ For a more detail look at this project, please visit this project's stories loca
 <td>Worker Monitoring System</td>
 <td>This worker monitors the activity of other workers.</td>
 <td>7/20/2018</td>
-<td>-</td>
+<td>&#10004;</td>
 </tr>
 
 <tr>
