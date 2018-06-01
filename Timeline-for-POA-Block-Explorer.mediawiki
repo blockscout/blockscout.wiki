@@ -42,7 +42,7 @@ For a more detail look at this project, please visit this project's stories loca
 <td>Events</td>
 <td>Contributor sees events for a transaction.</td>
 <td>4/29/2018</td>
-<td>-</td>
+<td>&#10004;</td>
 </tr>
 <tr>
 <td>Accounts</td>
