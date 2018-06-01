@@ -92,24 +92,24 @@ For a more detail look at this project, please visit this project's stories loca
 <td>Contract Verification</td>
 <td>Developer can verify deployed smart contract.</td>
 <td>6/15/2018</td>
-<td>-</td>
+<td>&#10004;</td>
 </tr>
 <tr>
 <td>Contract Interaction</td>
 <td>Developer can interact with smart contract.</td>
-<td>8/15/2018</td>
+<td>6/21/2018</td>
 <td>-</td>
 </tr>
 <tr>
 <td>Smart Contract Library</td>
 <td>Verified contracts are verified on other EVM chains.</td>
-<td>9/30/2018</td>
+<td>7/30/2018</td>
 <td>-</td>
 </tr>
 <tr>
 <td>Other Language Smart Contract Verification</td>
 <td>Developers can verify and interact with smart contracts in multiple languages.</td>
-<td>10/30/2018</td>
+<td>8/30/2018</td>
 <td>-</td>
 </tr>
 </tbody>
@@ -117,7 +117,7 @@ For a more detail look at this project, please visit this project's stories loca
 
 <h2>Workers and Architecture</h2>
 
-This project focueses on the workers that index each block and transaction on any EVM network. 
+This project focuses on the workers that index each block and transaction on any EVM network. 
 
 For a more detail look at this project, please visit this project's stories located <a href="https://github.com/poanetwork/poa-explorer/projects/1" target="_blank">here</a>.
 
@@ -166,13 +166,13 @@ For a more detail look at this project, please visit this project's stories loca
 <td>Events Workers</td>
 <td>This worker fetches events to aid in token support.</td>
 <td>5/15/2018</td>
-<td>-</td>
+<td>&#10004;</td>
 </tr>
 <tr>
 <td>Build Indexing Workers</td>
 <td>These workers are deployed when indexing the blockchain from scratch.</td>
 <td>6/15/2018</td>
-<td>-</td>
+<td>&#10004;</td>
 </tr>
 </tbody>
 </table>
