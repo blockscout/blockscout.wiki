@@ -60,13 +60,7 @@ For a more detail look at this project, please visit this project's stories loca
 <td>ERC 721 Token Support</td>
 <td>Contributor sees token transfers and balances for ERC721 tokens within accounts.</td>
 <td>7/31/2018</td>
-<td>-</td>
-</tr>
-<tr>
-<td>ERC 725 Token Support</td>
-<td>Contributor sees token transfers and balances for ERC721 tokens within accounts.</td>
-<td>7/31/2018</td>
-<td>-</td>
+<td>&#10004;</td>
 </tr>
 </tbody>
 </table>
