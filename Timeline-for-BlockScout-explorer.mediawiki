@@ -54,7 +54,7 @@ For a more detail look at this project, please visit this project's stories loca
 <td>ERC20 Token Support</td>
 <td>Contributor sees token transfers and balances for ERC20 tokens within accounts.</td>
 <td>5/30/2018</td>
-<td>-</td>
+<td>&#10004;</td>
 </tr>
 <tr>
 <td>ERC 721 Token Support</td>
